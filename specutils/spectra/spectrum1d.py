@@ -14,7 +14,7 @@ __all__ = ['Spectrum1D']
 __doctest_skip__ = ['Spectrum1D.spectral_resolution']
 
 
-class Spectrum1D(OneDSpectrumMixin, NDDataRef):
+class Spectrum1D(NDDataRef):
     """
     Spectrum container for 1D spectral data.
 
